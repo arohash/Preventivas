@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NetManager AI - Premium Edition</title>
+    <!-- Fontes Premium -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&family=Lexend:wght@300;400;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              accent: 'var(--accent-color)',
+              'accent-contrast': 'var(--accent-contrast)',
+              page: 'var(--bg-page)',
+              'page-contrast': 'var(--bg-contrast)',
+              card: 'var(--bg-card)',
+              sidebar: 'var(--bg-sidebar)',
+              title: 'var(--text-title)',
+              body: 'var(--text-body)',
+              border: 'var(--border-main)',
+            },
+            borderRadius: {
+              'custom': 'var(--radius-ui)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --accent-color: #3b82f6;
+        --accent-contrast: #ffffff;
+        --bg-page: #0f172a;
+        --bg-contrast: #f8fafc;
+        --bg-card: rgba(30, 41, 59, 0.7);
+        --bg-sidebar: #0f172a;
+        --text-title: #f8fafc;
+        --text-body: #94a3b8;
+        --border-main: rgba(51, 65, 85, 0.5);
+        --radius-ui: 1.5rem;
+        --glass-blur: 12px;
+        --font-main: 'Inter', sans-serif;
+      }
+
+      body {
+        background-color: var(--bg-page);
+        color: var(--page-contrast);
+        font-family: var(--font-main);
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+
+      .glass-effect {
+        backdrop-filter: blur(var(--glass-blur));
+        -webkit-backdrop-filter: blur(var(--glass-blur));
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar { width: 6px; }
+      ::-webkit-scrollbar-track { background: var(--bg-page); }
+      ::-webkit-scrollbar-thumb { background: var(--accent-color); border-radius: 10px; opacity: 0.5; }
+
+      @keyframes slide-up {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-premium { animation: slide-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+      
+      /* Utilitários para texto contrastante */
+      .text-contrast-auto { color: var(--page-contrast); }
+      .bg-accent-dynamic { background-color: var(--accent-color); color: var(--accent-contrast); }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/client": "https://esm.sh/react-dom@^19.2.3/client",
+    "react-dom": "https://esm.sh/react-dom@^19.2.3",
+    "uuid": "https://esm.sh/uuid@^13.0.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.33.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0",
+    "recharts": "https://esm.sh/recharts@^3.5.1",
+    "vite": "https://esm.sh/vite@^7.2.7",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
